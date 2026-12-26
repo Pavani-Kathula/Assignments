@@ -1,12 +1,15 @@
-Java Methods - 14 Solutions
+Java Blocks and Methods - Solutions
 
-This folder contains 14 beginner-friendly Java programs:
-- 01 to 07: void methods with no arguments
-- 08 to 14: return-type methods with no arguments
+Contains 22 separate Java programs:
+- Step 1: Static and non-static blocks (5 programs)
+- Step 2: void methods with arguments (7 programs)
+- Step 3: return-type methods with arguments (10 programs)
 
-Run a program:
-1. Open a terminal in this folder.
-2. Compile: javac 01_StudentInfo.java
-3. Run: java Student
+Each file contains its own class and main() method. Compile and run one file at a time.
+Example:
+    javac Student.java
+    java Student
 
-The class name after `java` must match the class inside the selected file.
+In Step1_StaticBlocks/05_Test.java, the invalid direct call to a non-static method
+inside a static block is included as a comment so the solution file compiles.
+The object-based call is active and demonstrates the correct approach.
