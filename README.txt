@@ -1,15 +1,22 @@
-Java Blocks and Methods - Solutions
+# If Else Assignment – Java
 
-Contains 22 separate Java programs:
-- Step 1: Static and non-static blocks (5 programs)
-- Step 2: void methods with arguments (7 programs)
-- Step 3: return-type methods with arguments (10 programs)
+**Topics Covered:**
+1. Simple If
+2. If-Else
+3. If-Else-If Ladder
 
-Each file contains its own class and main() method. Compile and run one file at a time.
-Example:
-    javac Student.java
-    java Student
+**Programming Language:** Java
 
-In Step1_StaticBlocks/05_Test.java, the invalid direct call to a non-static method
-inside a static block is included as a comment so the solution file compiles.
-The object-based call is active and demonstrates the correct approach.
+**Total Programs:** 22
+
+**IDE:** Visual Studio Code
+
+**Description:**
+
+This assignment contains Java programs based on conditional statements, including simple if, if-else, and if-else-if ladder.
+
+**How to Run:**
+1. Open the Java file in VS Code.
+2. Open the terminal.
+3. Compile using: `javac IfElsePractice.java`
+4. Run using: `java IfElsePractice`
